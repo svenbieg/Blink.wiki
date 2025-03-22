@@ -1,0 +1,38 @@
+<h2>Step by Step Guide</h2>
+
+1.) <a href="https://github.com/svenbieg/Blink/archive/refs/heads/main.zip">Download</a> the project
+
+2.) Open the solution with <a href="https://visualstudio.microsoft.com">Visual Studio</a> and build the project<br />
+<br />
+<img src="https://github.com/user-attachments/assets/377e1879-1a82-40f0-b376-d5d0c7f7e2ed" width="500" /><br />
+<br />
+MSBuild installs the required tools.<br />
+
+```
+Build started at 5:31 PM...
+1>------ Build started: Project: Blink, Configuration: Debug Rpi5 ------
+1>
+1>  Installing Compiler...
+1>  Downloading from "arm-gnu-toolchain-14.2.rel1-mingw-w64-i686-aarch64-none-elf.zip" (177,248,660 bytes).
+1>  [1/51] aarch64-none-elf-gcc -o obj\Users.svenb.Desktop.Blink.Runtime.string.c.o C:\Users\svenb\Desktop\Blink\Runtime\string.c
+1>  [2/51] aarch64-none-elf-gcc -o obj\Users.svenb.Desktop.Blink.Runtime.Rpi5.start.S.o C:\Users\svenb\Desktop\Blink\Runtime.Rpi5\start.S
+...
+1>  [49/51] aarch64-none-elf-ld -o Blink.elf --eh-frame-hdr --gc-sections -nostdlib --no-warn-rwx-segments
+1>  [50/51] aarch64-none-elf-objcopy -O binary Blink.elf kernel_2712.img
+1>  [51/51] cmd /c aarch64-none-elf-objdump -h Blink.elf > Blink.elf.txt
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 5:31 PM and took 26.357 seconds ==========
+```
+<br />
+3.) Connect Your device<br />
+<br />
+<img src="https://github.com/user-attachments/assets/d6a96592-7131-46cd-b393-7d10fd25c553" width="500" /><br />
+<br />
+4.) Open the project-folder in Visual Studio Code and start debugging<br />
+<br />
+<img src="https://github.com/user-attachments/assets/714a2215-54ac-457e-8d94-ad3dc3d51cca" width="400" /><br />
+<br />
+7.) Pause and set wait to zero<br />
+<br />
+<img src="https://github.com/user-attachments/assets/6ee5b3e6-bd48-456d-acfd-c2c37bdb82bf" width="500" /><br />
+
