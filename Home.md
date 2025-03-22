@@ -34,5 +34,5 @@ Build started at 5:31 PM...
 <br />
 7.) Pause and set wait to zero<br />
 <br />
-<img src="https://github.com/user-attachments/assets/6ee5b3e6-bd48-456d-acfd-c2c37bdb82bf" width="500" /><br />
+<img src="https://github.com/user-attachments/assets/6ee5b3e6-bd48-456d-acfd-c2c37bdb82bf" width="600" /><br />
 
