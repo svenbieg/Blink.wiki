@@ -24,15 +24,15 @@ Build started at 5:31 PM...
 ========== Build completed at 5:31 PM and took 26.357 seconds ==========
 ```
 <br />
-3.) Connect Your device<br />
+3.) Copy the files from 'Debug\Rpi5\SdCard' to an empty SD-card and insert it<br />
+<br />
+<img src="https://github.com/user-attachments/assets/4177ed4b-463b-4124-839e-d29a51399ad7" width="200" /><br />
+<br />
+4.) Connect Your device<br />
 <br />
 <img src="https://github.com/user-attachments/assets/d6a96592-7131-46cd-b393-7d10fd25c553" width="500" /><br />
 <br />
-4.) Open the project-folder in Visual Studio Code and start debugging<br />
+5.) Open the project-folder in Visual Studio Code and start debugging<br />
 <br />
 <img src="https://github.com/user-attachments/assets/714a2215-54ac-457e-8d94-ad3dc3d51cca" width="400" /><br />
 <br />
-7.) Pause and set wait to zero<br />
-<br />
-<img src="https://github.com/user-attachments/assets/6ee5b3e6-bd48-456d-acfd-c2c37bdb82bf" width="600" /><br />
-
