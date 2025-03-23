@@ -37,5 +37,5 @@ Build started at 5:31 PM...
 
 3.) Open the project-folder in Visual Studio Code and start debugging<br />
 <br />
-<img src="https://github.com/user-attachments/assets/bab6b496-34f6-4e2f-bc3f-efd526c90c66" width="350" /><br />
+<img src="https://github.com/user-attachments/assets/3c5a8d67-8c4a-4ada-aa39-ca2ff5c58928" width="350" /><br />
 <br />
