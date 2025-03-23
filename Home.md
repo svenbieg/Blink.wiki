@@ -1,8 +1,6 @@
 <h2>Step by Step Guide</h2>
 
-1.) <a href="https://github.com/svenbieg/Blink/archive/refs/heads/main.zip">Download</a> the project
-
-2.) Open the solution with <a href="https://visualstudio.microsoft.com">Visual Studio</a> and build the project<br />
+1.) <a href="https://github.com/svenbieg/Blink/archive/refs/heads/main.zip">Download</a> and build the project with <a href="https://visualstudio.microsoft.com">Visual Studio</a><br />
 <br />
 <img src="https://github.com/user-attachments/assets/377e1879-1a82-40f0-b376-d5d0c7f7e2ed" width="500" /><br />
 <br />
@@ -24,15 +22,18 @@ Build started at 5:31 PM...
 ========== Build completed at 5:31 PM and took 26.357 seconds ==========
 ```
 <br />
-3.) Copy the files from 'Debug\Rpi5\SdCard' to an empty SD-card and insert it<br />
+
+***
+
+2.) Copy the files from 'Debug\Rpi5\SdCard' to an empty SD-card and connect Your device<br />
 <br />
 <img src="https://github.com/user-attachments/assets/4177ed4b-463b-4124-839e-d29a51399ad7" width="200" /><br />
+<img src="https://github.com/user-attachments/assets/d6a96592-7131-46cd-b393-7d10fd25c553" width="400" /><br />
 <br />
-4.) Connect Your device<br />
-<br />
-<img src="https://github.com/user-attachments/assets/d6a96592-7131-46cd-b393-7d10fd25c553" width="500" /><br />
-<br />
-5.) Open the project-folder in Visual Studio Code and start debugging<br />
+
+***
+
+3.) Open the project-folder in Visual Studio Code and start debugging<br />
 <br />
 <img src="https://github.com/user-attachments/assets/714a2215-54ac-457e-8d94-ad3dc3d51cca" width="400" /><br />
 <br />
