@@ -1,6 +1,6 @@
 <h2>Step by Step Guide</h2>
 
-1.) <a href="https://github.com/svenbieg/Blink/archive/refs/heads/main.zip">Download</a> and build the project with <a href="https://visualstudio.microsoft.com">Visual Studio</a><br />
+1.) <a href="https://github.com/svenbieg/Blink/archive/refs/heads/main.zip">Download</a> and build the project with Visual Studio<br />
 <br />
 <img src="https://github.com/user-attachments/assets/377e1879-1a82-40f0-b376-d5d0c7f7e2ed" width="500" /><br />
 <br />
