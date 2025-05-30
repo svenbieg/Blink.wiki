@@ -27,9 +27,8 @@ Build started at 5:31 PM...
 
 ***
 
-2.) Copy the files from 'Debug\Rpi5\SdCard' to an empty SD-card and connect Your device<br />
+2.) Copy these <a href="https://github.com/user-attachments/files/20525254/SdCard.zip">files</a> to an empty SD-card and connect Your device<br />
 <br />
-<img src="https://github.com/user-attachments/assets/4177ed4b-463b-4124-839e-d29a51399ad7" width="200" /><br />
 <img src="https://github.com/user-attachments/assets/d6a96592-7131-46cd-b393-7d10fd25c553" width="400" /><br />
 <br />
 
