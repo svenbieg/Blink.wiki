@@ -34,7 +34,7 @@ Build started at 5:31 PM...
 
 ***
 
-3.) Open the project-folder in Visual Studio Code and start debugging<br />
+3.) Open the project-folder in Visual Studio Code and port drivers<br />
 <br />
 <img src="https://github.com/user-attachments/assets/436101f5-e15b-4cf0-ba5b-d9daf67c606d" width="350" /><br />
 <br />
