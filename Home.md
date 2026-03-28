@@ -34,7 +34,16 @@ Build started at 5:31 PM...
 
 ***
 
-3.) Open the project-folder in Visual Studio Code and port drivers<br />
+3.) Open the project-folder in Visual Studio Code and run the application<br />
 <br />
-<img src="https://github.com/user-attachments/assets/436101f5-e15b-4cf0-ba5b-d9daf67c606d" width="350" /><br />
+
+<img src="https://github.com/user-attachments/assets/a77a59c5-1c2b-4f90-9372-4f6e1443d2e5" width="350" /><br />
+<br />
+
+***
+
+4.) Send commands to the device in the serial monitor<br />
+<br />
+
+<img src="https://github.com/user-attachments/assets/845d91bd-35ac-44e8-ab78-bb5519945d99" width="600" /><br />
 <br />
