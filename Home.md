@@ -27,7 +27,7 @@ Build started at 5:31 PM...
 
 ***
 
-2.) Copy these <a href="https://github.com/user-attachments/files/20525254/SdCard.zip">files</a> to an empty SD-card and connect Your device<br />
+2.) On Raspberry Pi 5 You have to copy these <a href="https://github.com/user-attachments/files/20525254/SdCard.zip">files</a> to an empty SD-card<br />
 <br />
 <img src="https://github.com/user-attachments/assets/d6a96592-7131-46cd-b393-7d10fd25c553" width="400" /><br />
 <br />
